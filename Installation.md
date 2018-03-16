@@ -2,7 +2,7 @@
 
 ## Slicer 4.8+ Installation
 
-Follow the instructions on the [Slicer Wiki](http://www.slicer.org/slicerWiki/index.php/Documentation/4.0/Developers/Build_Instructions) to build Slicer from source,  Make sure you are building 4.8.1 or newer
+Follow the instructions on the [Slicer Wiki](http://www.slicer.org/slicerWiki/index.php/Documentation/4.0/Developers/Build_Instructions) to build Slicer from source,  Make sure you are building 4.8.1 or newer.
 
 ## Osteotomy Planner Build
 
@@ -15,7 +15,7 @@ Follow the instructions on the [Slicer Wiki](http://www.slicer.org/slicerWiki/in
 
 
 ### Build Osteotomy Planner
-Create and Osteotomy-build directory.  Configure with Cmake and build with the generator of choice.  Yu will need to specify the inner build directory of your Slicer
+Create an Osteotomy-build directory.  Configure with Cmake and build with the generator of choice.  You will need to specify the inner build directory of your Slicer build.
 ![Screenshot of Cmake Configuration](images/cmake.png)  
 
 
