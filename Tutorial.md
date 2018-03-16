@@ -3,7 +3,7 @@
 The Planner can be found under the 'Osteotomy Planning' category
 
 ## Input Data
-Instructions for creating a model hierarchy (and a demo data set) can be found [here][Creating-a-Model-Hierarchy-for-Osteotomy-Planner]
+Instructions for creating a model hierarchy (and a demo data set) can be found [here](Creating-a-Model-Hierarchy-for-Osteotomy-Planner)
 
 ## Demo video coming soon!
 
