@@ -2,7 +2,7 @@
 
 ## Slicer 4.8+ Installation
 
-Follow the instructions on the [Slicer Wiki](http://www.slicer.org/slicerWiki/index.php/Documentation/4.0/Developers/Build_Instructions) to build Slicer from source,  Make sure you are building 4.8.1 or newer.
+Follow the instructions on the [Slicer Wiki](http://www.slicer.org/slicerWiki/index.php/Documentation/4.0/Developers/Build_Instructions) to build Slicer from source.    Make sure you are building 4.8.1 or newer.
 
 ## Osteotomy Planner Build
 
