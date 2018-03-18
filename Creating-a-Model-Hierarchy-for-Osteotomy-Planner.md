@@ -1,6 +1,6 @@
 # Creating a Model Hierarchy for Osteotomy Planner
 
-A demo model hierarchy can be downloaded by clicking [here](https://github.com/KitwareMedical/OsteotomyPlanner/blob/master/Planner/Resources/Testing/ModelHierachyScene.mrb?raw=true).
+The Osteotomy Planner module requires a model hierarchy as its input.  The hierarchy should contain one or more surface models that comprise the bone structure.  A demo model hierarchy can be downloaded by clicking [here](https://github.com/KitwareMedical/OsteotomyPlanner/blob/master/Planner/Resources/Testing/ModelHierachyScene.mrb?raw=true).
 
 ## Create a model hierarchy using Model Maker
 
